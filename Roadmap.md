@@ -126,7 +126,12 @@ Legends:
 * Allow generating snappi and gosnappi code from .YAML or .JSON
 * The logic to do so shall reside in SDK itself
 
-### 26. openapiart should accept plugin to transform existing data model to openapiart-compatible data model
+### 26. Allow transforming non-openapiart-compatible API to openapiart-compatible API
 * Multiple teams are currently relying on proprietary API or .proto api
 * It's feasible to transform these API to equivalent openapiart-compatible API
+* openapiart should accept plugin that contains small logic for transforming API
 * This will help further adaption of openapiart
+
+### 27. Strong typing of choice fields in generated SDK - HP
+* Applicable for snappi, gosnappi
+* Need to reconsider whether choice fields should be allowed to be modified multiple times
